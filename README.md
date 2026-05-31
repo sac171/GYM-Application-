@@ -10,7 +10,7 @@ Designed with a strong focus on smooth user experience, cinematic layouts, moder
 
 🌐 Live Website:
 
-:contentReference[oaicite:0]{index=0}
+https://gym-application-psi.vercel.app/
 
 ---
 
